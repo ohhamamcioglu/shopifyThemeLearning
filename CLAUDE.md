@@ -1,0 +1,1 @@
+/home/ohh/projects/Shopify/shopifyTheme/Elizabeth/AGENTS.md
